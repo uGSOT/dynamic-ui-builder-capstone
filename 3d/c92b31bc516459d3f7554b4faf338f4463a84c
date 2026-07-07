@@ -1,0 +1,210 @@
+.gitignore
+  h_58f26069d268e6 27-28
+README.md
+  s_22c174829e3ed4::t_f8b7da4c4c527f 1,3,5,7,9,11-23,25,27-232
+eslint.config.js
+  s_22c174829e3ed4::t_deaa3dec388332 21-38
+package.json
+  s_22c174829e3ed4::t_29ff116fcef237 10-14,33-36,40-41,46-48
+src/App.test.jsx
+  s_22c174829e3ed4::t_25535b2b52e42f 1-28
+src/catalog/cta/FullWidthCentered/Fullwidthcentered.test.js
+  s_22c174829e3ed4::t_cf067675f3bac9 54-55
+src/catalog/cta/NewsletterSignup/NewsletterSignup.test.js
+  s_22c174829e3ed4::t_6af0138cbace71 39,42-43
+src/catalog/cta/SplitWithImage/SplitWithImage.test.js
+  s_22c174829e3ed4::t_5ada30e6695c02 32-33,35,78
+src/catalog/cta/defaultStyles.test.js
+  s_22c174829e3ed4::t_832afdb4c1c3b2 1-81
+src/catalog/faq/faqStyles.test.js
+  s_22c174829e3ed4::t_42163086288ee5 1-59
+src/catalog/faq/faqVariants.test.jsx
+  s_22c174829e3ed4::t_25a4f22b77c2e7 1-29
+src/catalog/features/featureStyles.test.js
+  s_22c174829e3ed4::t_9fff0e44037230 1-66
+src/catalog/footer/WithNewsletter/WithNewsletter.test.js
+  s_22c174829e3ed4::t_ed05ac58bedfd6 29,40-41
+src/catalog/footer/footerStyles.test.js
+  s_22c174829e3ed4::t_648934f3a50041 1-49
+src/catalog/footer/footerVariants.test.jsx
+  s_22c174829e3ed4::t_9bcc3cf339d4da 1-125
+src/catalog/hero/Centered/Centered.test.js
+  s_22c174829e3ed4::t_de1b11ba12a478 29,34,53-55
+src/catalog/hero/SplitImageLeft/SplitImageLeft.test.js
+  s_22c174829e3ed4::t_f1c57ffbd67bd0 37,44
+src/catalog/hero/SplitImageRight/SplitImageRight.test.js
+  s_22c174829e3ed4::t_b12a4cb763bd1b 37,44
+src/catalog/hero/WithSocialProof/WithSocialProof.test.js
+  s_22c174829e3ed4::t_0a4fe10638beba 34,39-41,46,53
+src/catalog/hero/heroStyles.test.js
+  s_22c174829e3ed4::t_7cdaeee8ed0341 1-51
+src/catalog/hero/heroVariants.test.jsx
+  s_22c174829e3ed4::t_2d5056a8916d51 1-45
+src/catalog/how-it-works/defaultStyles.test.js
+  s_22c174829e3ed4::t_e83d0a091fb5ee 1-68
+src/catalog/logo-cloud/LogoGrid/LogoGrid.test.js
+  s_22c174829e3ed4::t_4a3334de92a6ca 8-10,29,31,35,37,41,43,47,53,58,69-78,82-83,98,100
+src/catalog/logo-cloud/SimpleRow/SimpleRow.test.js
+  s_22c174829e3ed4::t_f71c0efddcc4e3 21,27,32,43-50,54-62,72,85,89
+src/catalog/logo-cloud/WithHeading/WithHeading.test.js
+  s_22c174829e3ed4::t_6077c59650a93f 8,15,29-30,34,36,40,42,49,51,55,60,62,71,73,79,83-84,88-98,100-102,110,117,121,123,125
+src/catalog/miscVariants.test.jsx
+  s_22c174829e3ed4::t_1614b0676c1e5a 1-61
+src/catalog/navbar/CenteredLogo/CenteredLogo.test.js
+  s_22c174829e3ed4::t_c6ae175f0ae835 15,21
+src/catalog/navbar/NavbarDemoHero.test.jsx
+  s_22c174829e3ed4::t_925e24d48f951f 1-32
+src/catalog/navbar/TransparentHero/TransparentHero.test.js
+  s_22c174829e3ed4::t_cf771555bf77a4 14
+src/catalog/navbar/navbarShared.test.jsx
+  s_22c174829e3ed4::t_b81d66fc75f7cc 1-116
+src/catalog/navbar/navbarStyles.test.js
+  s_22c174829e3ed4::t_2849466a290260 1-112
+src/catalog/navbar/navbarVariants.test.jsx
+  s_22c174829e3ed4::t_3b2b5da3bad572 1-86
+src/catalog/pricing/pricingStyles.test.js
+  s_22c174829e3ed4::t_56d9716490ffd8 1-59
+src/catalog/registry.test.js
+  s_22c174829e3ed4::t_cc37cc69d7fb92 1-44
+src/catalog/renderAllVariants.test.jsx
+  s_22c174829e3ed4::t_2f794a22bc5f40 1-37
+src/catalog/sharedComponents.test.jsx
+  s_22c174829e3ed4::t_13b4cb3cd1613f 1-136
+src/catalog/stats/statsIcon.test.js
+  s_22c174829e3ed4::t_d5597c9ae362b6 1-24
+src/catalog/stats/statsStyles.test.js
+  s_22c174829e3ed4::t_991816b70ffcdf 1-95
+src/catalog/stats/statsVariants.test.jsx
+  s_22c174829e3ed4::t_0cb0f8bffc52d3 1-22
+src/catalog/styleTokens.test.js
+  s_22c174829e3ed4::t_70b69ae3a99382 1-91
+src/catalog/team/GridLayout/GridLayout.test.js
+  s_22c174829e3ed4::t_a71c4466319e56 2
+src/catalog/team/GridWithDescription/GridWithDescription.test.js
+  s_22c174829e3ed4::t_a5ea95015e388e 2
+src/catalog/team/ShowcaseRow/ShowcaseRow.test.js
+  s_22c174829e3ed4::t_b48f2968a1ae1d 2
+src/catalog/team/teamStyles.test.js
+  s_22c174829e3ed4::t_eb13a527988b79 1-66
+src/catalog/team/teamVariants.test.jsx
+  s_22c174829e3ed4::t_b3c62217b3b58f 1-38
+src/catalog/testimonials/CardGrid/CardGrid.test.js
+  s_22c174829e3ed4::t_66243ac98ba47b 132-133,135,139,143,147,151,179-180
+src/catalog/testimonials/CardGrid/__snapshots__/CardGrid.test.js.snap
+  s_22c174829e3ed4::t_6fe52824db7d8a 1-157
+src/catalog/testimonials/Carousel/Carousel.test.js
+  s_22c174829e3ed4::t_c9a5d50c7b8ea6 109-110,112,161-163
+src/catalog/testimonials/Carousel/__snapshots__/Carousel.test.js.snap
+  s_22c174829e3ed4::t_f2215fb29fbb43 1-187
+src/catalog/testimonials/FeaturedSingle/FeaturedSingle.test.js
+  s_22c174829e3ed4::t_3abe21e83722fe 83-84,86-88,92,94,98,100,104,108
+src/catalog/testimonials/FeaturedSingle/__snapshots__/FeaturedSingle.test.js.snap
+  s_22c174829e3ed4::t_d9691debc97655 1-52
+src/components/builder/BuilderToolbar.test.jsx
+  s_22c174829e3ed4::t_01e10ce014722d 1-67
+src/components/builder/JsonEditor.test.jsx
+  s_22c174829e3ed4::t_9658db7946d137 1-108
+src/components/builder/PreviewFrame.jsx
+  s_22c174829e3ed4::t_0cc02ad6e0c411 19
+src/components/builder/PreviewFrame.test.jsx
+  s_22c174829e3ed4::t_3408f85ebba4e7 1-46
+src/components/builder/PreviewPanel.test.jsx
+  s_22c174829e3ed4::t_d4c2c2e6783b43 1-56
+src/components/builder/ValidationPanel.test.jsx
+  s_22c174829e3ed4::t_7b9bd95b6d9479 1-49
+src/components/gallery/ComponentPreview.test.jsx
+  s_22c174829e3ed4::t_006f19f8717f9a 1-45
+src/components/gallery/GallerySidebar.test.jsx
+  s_22c174829e3ed4::t_563c60ef2b2cd1 1-19
+src/components/gallery/GallerySidebarDisabled.test.jsx
+  s_22c174829e3ed4::t_4cd60ecba4948b 1-31
+src/components/gallery/JsonEditorPanel.test.jsx
+  s_22c174829e3ed4::t_96c70470b19fee 1-93
+src/components/gallery/NavbarGalleryPreview.test.jsx
+  s_22c174829e3ed4::t_00176798e2cef0 1-68
+src/components/gallery/PropsReferenceTable.test.jsx
+  s_22c174829e3ed4::t_bbec9c26c1e988 1-54
+src/components/gallery/VariantList.test.jsx
+  s_22c174829e3ed4::t_7d044e4df6e8a0 1-35
+src/components/layouts/AppHeader/AppHeader.test.jsx
+  s_22c174829e3ed4::t_95fad858178ef7 1-43
+src/components/layouts/AppLayout/AppLayout.test.jsx
+  s_22c174829e3ed4::t_4886d684ff4707 1-34
+src/components/ui/HowItWorks.jsx
+  s_22c174829e3ed4::t_ba240b5db9f62e 2
+src/components/ui/HowItWorks.test.jsx
+  s_22c174829e3ed4::t_8890640aee6cd0 1-67
+src/components/ui/Icon.test.jsx
+  s_22c174829e3ed4::t_e4db4037a5c94f 1-27
+src/main.test.jsx
+  s_22c174829e3ed4::t_3acec2d92d1390 1-24
+src/pages/BuilderPage/BuilderPage.test.jsx
+  s_22c174829e3ed4::t_9364faf5abde86 1-18
+src/pages/GalleryPage/GalleryPage.test.jsx
+  s_22c174829e3ed4::t_e30a513d70ada6 1-61
+src/pages/HomePage/HomePage.test.jsx
+  s_22c174829e3ed4::t_f969d679196c87 1-14
+src/pages/PreviewPage/PreviewPage.test.jsx
+  s_22c174829e3ed4::t_184bf98d79c8b3 1-81
+src/renderer/SectionRenderer.jsx
+  s_22c174829e3ed4::t_95c2de940f2409 31-32
+src/renderer/SectionRenderer.test.jsx
+  s_22c174829e3ed4::t_99b7a86988ba53 1-48
+src/renderer/SiteRenderer.test.jsx
+  s_22c174829e3ed4::t_58d0f09be622b8 1-80
+src/store/builderSlice.test.js
+  s_22c174829e3ed4::t_c28b89bdfecc88 1-72
+src/store/gallerySlice.test.js
+  s_22c174829e3ed4::t_e7302d9275c4a1 1-88
+src/store/index.test.js
+  s_22c174829e3ed4::t_cc9b5801ea0541 1-15
+src/store/sliceInit.test.js
+  s_22c174829e3ed4::t_7799caaa0e1123 1-62
+src/store/uiSlice.test.js
+  s_22c174829e3ed4::t_5df932da2e93a2 1-34
+src/templates/templates.test.js
+  s_22c174829e3ed4::t_437d31139c9f59 1-51
+src/test/renderWithProviders.jsx
+  s_22c174829e3ed4::t_834d84362620b2 1-32
+src/test/setup.js
+  s_22c174829e3ed4::t_9780c7f9466ce1 1-54
+src/utils/iconmap.test.jsx
+  s_22c174829e3ed4::t_edb2d78ff02ca4 1-26
+src/utils/previewViewport.test.js
+  s_22c174829e3ed4::t_6835de5d024e42 1-53
+src/utils/resolveSection.test.js
+  s_22c174829e3ed4::t_155a2cfe4da796 1-92
+src/utils/resolveStyles.test.js
+  s_22c174829e3ed4::t_a5074be61f6480 1-72
+src/utils/sessionStorage.test.js
+  s_22c174829e3ed4::t_eea4a512cceab8 1-40
+src/utils/storage.test.js
+  s_22c174829e3ed4::t_8110b6ad57df30 1-47
+src/utils/validateConfig.js
+  s_22c174829e3ed4::t_bbeb424c0d146d 62-63,72
+src/utils/validateConfig.test.js
+  s_22c174829e3ed4::t_461c5bd8a95e7c 1-154
+vite.config.js
+  s_22c174829e3ed4::t_cb34d279e97f66 1,5-17,20-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "3dc92b31bc516459d3f7554b4faf338f4463a84c",
+  "prompts": {},
+  "humans": {
+    "h_58f26069d268e6": {
+      "author": "mithun-ugsot <mithun.s@upgradsot.com>"
+    }
+  },
+  "sessions": {
+    "s_22c174829e3ed4": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "28ae127b-ebe7-4a18-98e7-128cdd296fe4",
+        "model": "unknown"
+      },
+      "human_author": "mithun-ugsot <mithun.s@upgradsot.com>"
+    }
+  }
+}
