@@ -1,5 +1,5 @@
 import { render, screen } from "@testing-library/react";
-import GridWithBio from "./GridWithBio.jsx";
+import GridWithBio from "./GridWithDescription.jsx";
 
 describe("GridWithBio", () => {
   it("renders heading, subheading, members, bios, and links", () => {

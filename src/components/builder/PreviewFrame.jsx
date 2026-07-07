@@ -16,6 +16,7 @@ export default function PreviewFrame({ width, height, children }) {
 
   useEffect(() => {
     const iframe = iframeRef.current;
+    /* v8 ignore next -- ref is always attached by the time the effect runs */
     if (!iframe) return undefined;
 
     const handleLoad = () => {

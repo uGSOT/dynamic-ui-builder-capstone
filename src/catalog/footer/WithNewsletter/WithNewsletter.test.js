@@ -26,7 +26,7 @@ describe("WithNewsletter", () => {
   });
 
   it("submits the subscription form and shows success status", () => {
-    jest.useFakeTimers();
+    vi.useFakeTimers();
     render(<WithNewsletter newsletter={customNewsletter} />);
 
     const input = screen.getByPlaceholderText("Mock email placeholder");
@@ -37,7 +37,7 @@ describe("WithNewsletter", () => {
 
     expect(screen.getByText("Subscribed")).toBeInTheDocument();
 
-    jest.runAllTimers();
-    jest.useRealTimers();
+    vi.runAllTimers();
+    vi.useRealTimers();
   });
 });

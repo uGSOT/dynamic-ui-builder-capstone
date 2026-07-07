@@ -1,5 +1,5 @@
 import { render, screen } from "@testing-library/react";
-import GridSimple from "./GridSimple.jsx";
+import GridSimple from "./GridLayout.jsx";
 
 describe("GridSimple", () => {
   it("renders heading, subheading, and team members", () => {

@@ -1,0 +1,157 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`CardGrid > matches snapshot 1`] = `
+<DocumentFragment>
+  <section
+    class="w-full bg-white py-10 sm:py-12"
+  >
+    <div
+      class="max-w-6xl mx-auto px-6"
+    >
+      <div
+        class="flex flex-col mb-12 text-center items-center"
+      >
+        <p
+          class="mb-2 text-xs font-bold text-[#e50913] uppercase tracking-widest"
+        >
+          Testimonials
+        </p>
+        <h2
+          class="text-3xl sm:text-4xl font-bold text-gray-900 tracking-tight"
+        >
+          Trusted by startup teams
+        </h2>
+        <p
+          class="mt-3 max-w-xl text-sm font-normal text-gray-500 leading-relaxed"
+        >
+          See what founders and operators say about working with us.
+        </p>
+      </div>
+      <div
+        class="grid grid-cols-1 md:grid-cols-3 gap-6"
+      >
+        <div
+          class="flex flex-col gap-4 border bg-white border-gray-100 rounded-xl shadow-none p-6"
+        >
+          <span
+            class="text-4xl font-serif leading-none text-[#e50913]"
+          >
+            "
+          </span>
+          <p
+            class="text-sm font-normal text-gray-900 leading-relaxed"
+          >
+            This product has become indispensable to our daily workflow. It's simple, powerful, and saves us hours every week.
+          </p>
+          <div
+            class="flex items-center gap-3 mt-auto"
+          >
+            <img
+              alt="Sarah Chen"
+              class="w-10 h-10 rounded-full object-cover"
+              src="/assets/images/avatar1.jpg"
+            />
+            <div>
+              <p
+                class="text-sm font-semibold text-gray-900"
+              >
+                Sarah Chen
+              </p>
+              <p
+                class="text-xs font-normal text-gray-500"
+              >
+                Co-founder & CEO
+              </p>
+            </div>
+            <img
+              alt="Luminara"
+              class="ml-auto h-5 w-auto object-contain"
+              src="/assets/logos/figma.svg"
+            />
+          </div>
+        </div>
+        <div
+          class="flex flex-col gap-4 border bg-white border-gray-100 rounded-xl shadow-none p-6"
+        >
+          <span
+            class="text-4xl font-serif leading-none text-[#e50913]"
+          >
+            "
+          </span>
+          <p
+            class="text-sm font-normal text-gray-900 leading-relaxed"
+          >
+            Onboarding was effortless and we saw value within days. The team moves fast and genuinely cares about our success.
+          </p>
+          <div
+            class="flex items-center gap-3 mt-auto"
+          >
+            <img
+              alt="Arjun Patel"
+              class="w-10 h-10 rounded-full object-cover"
+              src="/assets/images/avatar2.jpg"
+            />
+            <div>
+              <p
+                class="text-sm font-semibold text-gray-900"
+              >
+                Arjun Patel
+              </p>
+              <p
+                class="text-xs font-normal text-gray-500"
+              >
+                CTO
+              </p>
+            </div>
+            <img
+              alt="Flowbase"
+              class="ml-auto h-5 w-auto object-contain"
+              src="/assets/logos/vercel.svg"
+            />
+          </div>
+        </div>
+        <div
+          class="flex flex-col gap-4 border bg-white border-gray-100 rounded-xl shadow-none p-6"
+        >
+          <span
+            class="text-4xl font-serif leading-none text-[#e50913]"
+          >
+            "
+          </span>
+          <p
+            class="text-sm font-normal text-gray-900 leading-relaxed"
+          >
+            The best support experience we've had as a startup. Thoughtful product, clear roadmap, and an amazing team behind it.
+          </p>
+          <div
+            class="flex items-center gap-3 mt-auto"
+          >
+            <img
+              alt="Mina Lee"
+              class="w-10 h-10 rounded-full object-cover"
+              src="/assets/images/avatar3.jpg"
+            />
+            <div>
+              <p
+                class="text-sm font-semibold text-gray-900"
+              >
+                Mina Lee
+              </p>
+              <p
+                class="text-xs font-normal text-gray-500"
+              >
+                Head of Operations
+              </p>
+            </div>
+            <img
+              alt="Springboard"
+              class="ml-auto h-5 w-auto object-contain"
+              src="/assets/logos/linear.svg"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</DocumentFragment>
+`;

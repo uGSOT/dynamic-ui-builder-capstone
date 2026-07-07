@@ -80,43 +80,32 @@ describe("FeaturedSingle", () => {
   });
 
   test("applies quote color", () => {
-    render(<FeaturedSingle quoteColor="#ff0000" />);
+    // Colors are design tokens mapped to Tailwind classes, not inline styles.
+    render(<FeaturedSingle styles={{ quoteColor: "primary" }} />);
 
-    expect(
-      screen.getByText(`"${defaultProps.quote}"`)
-    ).toHaveStyle({
-      color: "#ff0000",
-    });
+    expect(screen.getByText(`"${defaultProps.quote}"`)).toHaveClass(
+      "text-[#e50913]"
+    );
   });
 
   test("applies name color", () => {
-    render(<FeaturedSingle nameColor="#00ff00" />);
+    render(<FeaturedSingle styles={{ nameColor: "primary" }} />);
 
-    expect(
-      screen.getByText(defaultProps.name)
-    ).toHaveStyle({
-      color: "#00ff00",
-    });
+    expect(screen.getByText(defaultProps.name)).toHaveClass("text-[#e50913]");
   });
 
   test("applies role color", () => {
-    render(<FeaturedSingle roleColor="#0000ff" />);
+    render(<FeaturedSingle styles={{ roleColor: "primary" }} />);
 
-    expect(
-      screen.getByText(defaultProps.role)
-    ).toHaveStyle({
-      color: "#0000ff",
-    });
+    expect(screen.getByText(defaultProps.role)).toHaveClass("text-[#e50913]");
   });
 
   test("applies accent color to decorative quote", () => {
-    render(<FeaturedSingle accentColor="#123456" />);
+    render(<FeaturedSingle styles={{ accentColor: "muted" }} />);
 
     const quotes = screen.getAllByText('"');
 
-    expect(quotes[0]).toHaveStyle({
-      color: "#123456",
-    });
+    expect(quotes[0]).toHaveClass("text-gray-500");
   });
 
   test("renders left alignment", () => {

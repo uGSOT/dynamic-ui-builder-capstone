@@ -31,25 +31,26 @@ describe("WithSocialProof", () => {
   });
 
   it("renders social proof text and avatar images", () => {
-    render(<WithSocialProof />);
+    const { container } = render(<WithSocialProof />);
 
     expect(
       screen.getByText("Joined by 12,000+ developers this week")
     ).toBeInTheDocument();
-    const imgs = screen.getAllByRole("img");
-    // Default has 4 avatars, no main image
+    // Avatars are decorative (alt=""), so count the img elements directly.
+    // Default has 4 avatars, no main image.
+    const imgs = container.querySelectorAll("img");
     expect(imgs.length).toBe(4);
   });
 
   it("renders a custom headline when passed", () => {
-    render(<WithSocialProof headline="Build faster. Launch sooner." />);
+    render(<WithSocialProof heading="Build faster. Launch sooner." />);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
       "Build faster. Launch sooner."
     );
   });
 
   it("renders custom subtext when passed", () => {
-    render(<WithSocialProof subtext="A faster way to ship your product." />);
+    render(<WithSocialProof subheading="A faster way to ship your product." />);
     expect(
       screen.getByText("A faster way to ship your product.")
     ).toBeInTheDocument();

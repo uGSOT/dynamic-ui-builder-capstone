@@ -129,33 +129,26 @@ describe("CardGrid", () => {
   });
 
   test("applies heading color style", () => {
-    render(<CardGrid headingColor="#ff0000" />);
+    // Colors are design tokens mapped to Tailwind classes, not inline styles.
+    render(<CardGrid styles={{ headingColor: "primary" }} />);
 
-    const heading = screen.getByRole("heading");
-
-    expect(heading).toHaveStyle({
-      color: "#ff0000",
-    });
+    expect(screen.getByRole("heading")).toHaveClass("text-[#e50913]");
   });
 
   test("applies quote color", () => {
-    render(<CardGrid quoteColor="#008000" />);
+    render(<CardGrid styles={{ quoteColor: "primary" }} />);
 
     expect(
       screen.getByText(defaultProps.testimonials[0].quote)
-    ).toHaveStyle({
-      color: "#008000",
-    });
+    ).toHaveClass("text-[#e50913]");
   });
 
   test("applies accent color to quotation mark", () => {
-    render(<CardGrid accentColor="#123456" />);
+    render(<CardGrid styles={{ accentColor: "muted" }} />);
 
     const quotes = screen.getAllByText('"');
 
-    expect(quotes[0]).toHaveStyle({
-      color: "#123456",
-    });
+    expect(quotes[0]).toHaveClass("text-gray-500");
   });
 
   test("renders correct number of cards", () => {
@@ -183,9 +176,8 @@ describe("CardGrid", () => {
   });
 
   test("renders correct grid columns", () => {
-    const { container } = render(
-      <CardGrid styles={{ columns: 4 }} />
-    );
+    // `columns` is a top-level prop, not a style token.
+    const { container } = render(<CardGrid columns={4} />);
 
     expect(container.querySelector(".md\\:grid-cols-4")).toBeInTheDocument();
   });

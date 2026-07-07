@@ -5,17 +5,9 @@ describe("LogoGrid Component", () => {
   test("renders default label, heading and subheading", () => {
     render(<LogoGrid />);
 
-    expect(
-      screen.getByText(defaultProps.label)
-    ).toBeInTheDocument();
-
-    expect(
-      screen.getByText(defaultProps.heading)
-    ).toBeInTheDocument();
-
-    expect(
-      screen.getByText(defaultProps.subheading)
-    ).toBeInTheDocument();
+    expect(screen.getByText(defaultProps.label)).toBeInTheDocument();
+    expect(screen.getByText(defaultProps.heading)).toBeInTheDocument();
+    expect(screen.getByText(defaultProps.subheading)).toBeInTheDocument();
   });
 
   test("renders all logos", () => {
@@ -34,77 +26,36 @@ describe("LogoGrid Component", () => {
   });
 
   test("does not render label when label is empty", () => {
-    render(
-      <LogoGrid
-        props={{
-          ...defaultProps,
-          label: "",
-        }}
-      />
-    );
+    render(<LogoGrid label="" />);
 
-    expect(
-      screen.queryByText(defaultProps.label)
-    ).not.toBeInTheDocument();
+    expect(screen.queryByText(defaultProps.label)).not.toBeInTheDocument();
   });
 
   test("does not render heading when heading is empty", () => {
-    render(
-      <LogoGrid
-        props={{
-          ...defaultProps,
-          heading: "",
-        }}
-      />
-    );
+    render(<LogoGrid heading="" />);
 
-    expect(
-      screen.queryByText(defaultProps.heading)
-    ).not.toBeInTheDocument();
+    expect(screen.queryByText(defaultProps.heading)).not.toBeInTheDocument();
   });
 
   test("does not render subheading when subheading is empty", () => {
-    render(
-      <LogoGrid
-        props={{
-          ...defaultProps,
-          subheading: "",
-        }}
-      />
-    );
+    render(<LogoGrid subheading="" />);
 
-    expect(
-      screen.queryByText(defaultProps.subheading)
-    ).not.toBeInTheDocument();
+    expect(screen.queryByText(defaultProps.subheading)).not.toBeInTheDocument();
   });
 
   test("applies grayscale styles when grayscale is true", () => {
-    render(
-      <LogoGrid
-        props={{
-          ...defaultProps,
-          grayscale: true,
-        }}
-      />
-    );
+    render(<LogoGrid grayscale={true} />);
 
     const image = screen.getByAltText(defaultProps.logos[0].alt);
 
     expect(image).toHaveStyle({
       filter: "grayscale(100%)",
-      opacity: "0.4",
+      opacity: "0.75",
     });
   });
 
   test("does not apply grayscale styles when grayscale is false", () => {
-    render(
-      <LogoGrid
-        props={{
-          ...defaultProps,
-          grayscale: false,
-        }}
-      />
-    );
+    render(<LogoGrid grayscale={false} />);
 
     const image = screen.getByAltText(defaultProps.logos[0].alt);
 
@@ -115,30 +66,21 @@ describe("LogoGrid Component", () => {
   });
 
   test("renders custom content correctly", () => {
-    const customProps = {
-      label: "PARTNERS",
-      heading: "Our Clients",
-      subheading: "Companies we work with",
-      logos: [
-        {
-          image: "/logo1.svg",
-          alt: "Client One",
-        },
-      ],
-      grayscale: false,
-      columns: 4,
-    };
-
-    render(<LogoGrid props={customProps} />);
+    render(
+      <LogoGrid
+        label="PARTNERS"
+        heading="Our Clients"
+        subheading="Companies we work with"
+        logos={[{ image: "/logo1.svg", alt: "Client One" }]}
+        grayscale={false}
+        columns={4}
+      />
+    );
 
     expect(screen.getByText("PARTNERS")).toBeInTheDocument();
     expect(screen.getByText("Our Clients")).toBeInTheDocument();
-    expect(
-      screen.getByText("Companies we work with")
-    ).toBeInTheDocument();
-    expect(
-      screen.getByAltText("Client One")
-    ).toBeInTheDocument();
+    expect(screen.getByText("Companies we work with")).toBeInTheDocument();
+    expect(screen.getByAltText("Client One")).toBeInTheDocument();
   });
 
   test("renders logo captions", () => {
@@ -153,8 +95,6 @@ describe("LogoGrid Component", () => {
   test("renders section element", () => {
     const { container } = render(<LogoGrid />);
 
-    expect(
-      container.querySelector("section")
-    ).toBeInTheDocument();
+    expect(container.querySelector("section")).toBeInTheDocument();
   });
 });

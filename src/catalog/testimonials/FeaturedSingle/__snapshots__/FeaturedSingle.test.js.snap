@@ -1,0 +1,52 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`FeaturedSingle > matches snapshot 1`] = `
+<DocumentFragment>
+  <section
+    class="w-full bg-gray-50 py-16 sm:py-20"
+  >
+    <div
+      class="max-w-3xl mx-auto px-6 flex flex-col gap-8 text-center items-center"
+    >
+      <span
+        class="text-8xl font-serif leading-none opacity-20 text-[#e50913]"
+      >
+        "
+      </span>
+      <blockquote
+        class="-mt-10 text-3xl font-semibold text-gray-900 leading-snug"
+      >
+        "This product has completely changed the way we work. Our team is more aligned and moving faster than ever."
+      </blockquote>
+      <div
+        class="flex items-center gap-4"
+      >
+        <img
+          alt="Jessica Park"
+          class="w-14 h-14 rounded-full object-cover"
+          src="/assets/images/avatar1.jpg"
+        />
+        <div
+          class="text-left"
+        >
+          <p
+            class="font-semibold text-gray-900"
+          >
+            Jessica Park
+          </p>
+          <p
+            class="text-sm font-normal text-gray-500"
+          >
+            Head of Operations
+          </p>
+        </div>
+        <img
+          alt="Acme"
+          class="ml-4 h-6 w-auto object-contain"
+          src="/assets/logos/figma.svg"
+        />
+      </div>
+    </div>
+  </section>
+</DocumentFragment>
+`;

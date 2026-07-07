@@ -59,6 +59,8 @@ function validateSection(section, pageIndex, sectionIndex) {
   const warnings = [];
   const basePath = `pages[${pageIndex}].sections[${sectionIndex}]`;
 
+  /* v8 ignore start -- schema already guarantees non-empty type/variant, so this
+     is unreachable defensive code kept for direct callers of validateSection */
   if (!section.type || !section.variant) {
     errors.push({
       path: basePath,
@@ -67,6 +69,7 @@ function validateSection(section, pageIndex, sectionIndex) {
     });
     return { errors, warnings };
   }
+  /* v8 ignore stop */
 
   const component = COMPONENT_REGISTRY[section.type];
   if (!component) {

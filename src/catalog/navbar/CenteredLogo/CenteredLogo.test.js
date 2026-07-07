@@ -12,13 +12,13 @@ describe("CenteredLogo", () => {
   it("renders centered logo and split navigation links", () => {
     render(
       <CenteredLogo
-        logo={{ type: "text", text: "Studio" }}
+        logo={{ type: "text", text: "Acme" }}
         navLinks={navLinks}
         ctaButton={{ label: "Let's talk", href: "#contact" }}
       />
     );
 
-    expect(screen.getByText("Studio")).toBeInTheDocument();
+    expect(screen.getByText("Acme")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Work" })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Blog" })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Let's talk" })).toBeInTheDocument();
