@@ -106,11 +106,10 @@ describe("Carousel", () => {
   });
 
   test("applies heading color", () => {
-    render(<Carousel headingColor="#ff0000" />);
+    // Colors are design tokens mapped to Tailwind classes, not inline styles.
+    render(<Carousel styles={{ headingColor: "primary" }} />);
 
-    expect(screen.getByRole("heading")).toHaveStyle({
-      color: "#ff0000",
-    });
+    expect(screen.getByRole("heading")).toHaveClass("text-[#e50913]");
   });
 
   test("next button changes visible testimonial", () => {
@@ -159,7 +158,9 @@ describe("Carousel", () => {
 
     render(<Carousel testimonials={testimonials} />);
 
-    expect(screen.getByText("Amazing Product")).toBeInTheDocument();
+    // With a single testimonial and the default 3 visible slots, the carousel
+    // repeats the same card, so assert at least one instance renders.
+    expect(screen.getAllByText("Amazing Product").length).toBeGreaterThan(0);
   });
 
   test("renders only two cards when visibleCards is 2", () => {

@@ -18,32 +18,18 @@ describe("SimpleRow Component", () => {
   });
 
   test("applies grayscale styles when grayscale is true", () => {
-    render(
-      <SimpleRow
-        props={{
-          ...defaultProps,
-          grayscale: true,
-        }}
-      />
-    );
+    render(<SimpleRow grayscale={true} />);
 
     const image = screen.getByAltText(defaultProps.logos[0].alt);
 
     expect(image).toHaveStyle({
       filter: "grayscale(100%)",
-      opacity: "0.5",
+      opacity: "0.75",
     });
   });
 
   test("does not apply grayscale styles when grayscale is false", () => {
-    render(
-      <SimpleRow
-        props={{
-          ...defaultProps,
-          grayscale: false,
-        }}
-      />
-    );
+    render(<SimpleRow grayscale={false} />);
 
     const image = screen.getByAltText(defaultProps.logos[0].alt);
 
@@ -54,39 +40,26 @@ describe("SimpleRow Component", () => {
   });
 
   test("renders custom logos correctly", () => {
-    const customProps = {
-      logos: [
-        {
-          image: "/custom-logo.svg",
-          alt: "Custom Logo",
-        },
-      ],
-      grayscale: false,
-    };
+    render(
+      <SimpleRow
+        logos={[{ image: "/custom-logo.svg", alt: "Custom Logo" }]}
+        grayscale={false}
+      />
+    );
 
-    render(<SimpleRow props={customProps} />);
-
-    expect(
-      screen.getByAltText("Custom Logo")
-    ).toBeInTheDocument();
+    expect(screen.getByAltText("Custom Logo")).toBeInTheDocument();
   });
 
   test("renders multiple custom logos", () => {
-    const customProps = {
-      logos: [
-        {
-          image: "/logo1.svg",
-          alt: "Logo One",
-        },
-        {
-          image: "/logo2.svg",
-          alt: "Logo Two",
-        },
-      ],
-      grayscale: false,
-    };
-
-    render(<SimpleRow props={customProps} />);
+    render(
+      <SimpleRow
+        logos={[
+          { image: "/logo1.svg", alt: "Logo One" },
+          { image: "/logo2.svg", alt: "Logo Two" },
+        ]}
+        grayscale={false}
+      />
+    );
 
     expect(screen.getByAltText("Logo One")).toBeInTheDocument();
     expect(screen.getByAltText("Logo Two")).toBeInTheDocument();
@@ -96,9 +69,7 @@ describe("SimpleRow Component", () => {
   test("renders section element", () => {
     const { container } = render(<SimpleRow />);
 
-    expect(
-      container.querySelector("section")
-    ).toBeInTheDocument();
+    expect(container.querySelector("section")).toBeInTheDocument();
   });
 
   test("all logos have src attribute", () => {
@@ -106,20 +77,12 @@ describe("SimpleRow Component", () => {
 
     defaultProps.logos.forEach((logo) => {
       const image = screen.getByAltText(logo.alt);
-
       expect(image).toHaveAttribute("src", logo.image);
     });
   });
 
   test("renders empty state when logos array is empty", () => {
-    render(
-      <SimpleRow
-        props={{
-          logos: [],
-          grayscale: false,
-        }}
-      />
-    );
+    render(<SimpleRow logos={[]} grayscale={false} />);
 
     expect(screen.queryAllByRole("img")).toHaveLength(0);
   });

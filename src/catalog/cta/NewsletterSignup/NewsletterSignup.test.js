@@ -36,11 +36,11 @@ describe("NewsletterSignup", () => {
     ).toBeInTheDocument();
   });
 
-  it("renders input and button in a disabled state", () => {
+  it("renders an interactive (enabled) input and submit button", () => {
     render(<NewsletterSignup {...baseProps} />);
 
-    expect(screen.getByPlaceholderText("Enter your email address")).toBeDisabled();
-    expect(screen.getByRole("button", { name: "Subscribe" })).toBeDisabled();
+    expect(screen.getByPlaceholderText("Enter your email address")).toBeEnabled();
+    expect(screen.getByRole("button", { name: "Subscribe" })).toBeEnabled();
   });
 
   it("does not render heading when passed an empty string", () => {

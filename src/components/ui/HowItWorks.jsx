@@ -1,5 +1,5 @@
 import React from "react";
-import { DynamicIcon } from "../../utils/iconMap";
+import { DynamicIcon } from "../../utils/iconmap";
 
 export default function HowItWorks({ sectionConfig }) {
   if (!sectionConfig || !sectionConfig.props) return null;

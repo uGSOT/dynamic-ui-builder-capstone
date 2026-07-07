@@ -26,12 +26,12 @@ describe('Centered', () => {
   })
 
   it('renders a custom headline when passed', () => {
-    render(<Centered headline="Build faster. Launch sooner." />)
+    render(<Centered heading="Build faster. Launch sooner." />)
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Build faster. Launch sooner.')
   })
 
   it('renders custom subtext when passed', () => {
-    render(<Centered subtext="A faster way to ship your product." />)
+    render(<Centered subheading="A faster way to ship your product." />)
     expect(screen.getByText('A faster way to ship your product.')).toBeInTheDocument()
   })
 
@@ -50,8 +50,9 @@ describe('Centered', () => {
   })
 
   it('renders an image when imageUrl is passed', () => {
-    render(<Centered imageUrl="/assets/screenshot.png" />)
-    const img = screen.getByRole('img')
+    // The hero image is decorative (alt=""), so it has no "img" role — query the element directly.
+    const { container } = render(<Centered imageUrl="/assets/screenshot.png" />)
+    const img = container.querySelector('img')
     expect(img).toBeInTheDocument()
     expect(img).toHaveAttribute('src', '/assets/screenshot.png')
   })

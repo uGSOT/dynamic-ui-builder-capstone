@@ -29,9 +29,10 @@ describe("SplitWithImage", () => {
   });
 
   it("renders the image when imageUrl is provided", () => {
-    render(<SplitWithImage {...baseProps} />);
+    // The image is decorative (alt=""), so it has no "img" role — query it directly.
+    const { container } = render(<SplitWithImage {...baseProps} />);
 
-    const img = screen.getByRole("img");
+    const img = container.querySelector("img");
     expect(img).toBeInTheDocument();
     expect(img).toHaveAttribute("src", baseProps.imageUrl);
   });

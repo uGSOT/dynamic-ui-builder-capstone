@@ -34,14 +34,14 @@ describe("SplitImageLeft", () => {
   });
 
   it("renders a custom headline when passed", () => {
-    render(<SplitImageLeft headline="Build faster. Launch sooner." />);
+    render(<SplitImageLeft heading="Build faster. Launch sooner." />);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
       "Build faster. Launch sooner."
     );
   });
 
   it("renders custom subtext when passed", () => {
-    render(<SplitImageLeft subtext="A faster way to ship your product." />);
+    render(<SplitImageLeft subheading="A faster way to ship your product." />);
     expect(
       screen.getByText("A faster way to ship your product.")
     ).toBeInTheDocument();

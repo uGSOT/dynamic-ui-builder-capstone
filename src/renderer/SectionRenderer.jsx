@@ -28,8 +28,8 @@ export default function SectionRenderer({
   const Component = variantEntry.component;
   const componentKey = `${resolved.id ?? resolved.variant}-${viewport}`;
   const componentProps = {
-    ...(resolved.props ?? {}),
-    styles: resolved.styles ?? {},
+    ...resolved.props,
+    styles: resolved.styles,
     ...navbarProps,
   };
 

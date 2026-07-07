@@ -1,5 +1,5 @@
 import { render, screen } from "@testing-library/react";
-import CompactRow from "./CompactRow.jsx";
+import CompactRow from "./ShowcaseRow.jsx";
 
 describe("CompactRow", () => {
   it("renders heading, subheading, and team members", () => {

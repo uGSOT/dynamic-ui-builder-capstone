@@ -51,8 +51,8 @@ describe("FullWidthCentered", () => {
     render(
       <FullWidthCentered
         heading="Standalone heading"
-        primaryAction={undefined}
-        secondaryAction={undefined}
+        primaryAction={null}
+        secondaryAction={null}
       />
     );
 

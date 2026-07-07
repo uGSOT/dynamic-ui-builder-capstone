@@ -11,7 +11,7 @@ describe("TransparentHero", () => {
       />
     );
 
-    expect(screen.getByText("UI Builder")).toBeInTheDocument();
+    expect(screen.getByText("LaunchPad")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Get started" })).toBeInTheDocument();
   });
 });
